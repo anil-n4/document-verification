@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+easyocr
+tensorflow
+numpy
+pandas
+pillow

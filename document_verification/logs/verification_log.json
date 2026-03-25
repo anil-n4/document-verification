@@ -1,0 +1,104 @@
+[
+  {
+    "timestamp": "2026-03-25T22:07:41.873665",
+    "session_id": "f91f8f6d",
+    "result": {
+      "status": "Forged",
+      "confidence": 0.32499999999999996,
+      "risk_percentage": 67,
+      "explanations": [
+        "Adequate text extracted",
+        "Valid ID number format detected",
+        "Valid name format detected",
+        "Image analysis shows potential inconsistencies",
+        "High compression inconsistency detected (std: 35.2)",
+        "Extreme pixel differences suggest manipulation",
+        "Database verification concerns detected",
+        "ID not found in database",
+        "Multiple indicators suggest document manipulation"
+      ],
+      "module_scores": {
+        "ocr": 1.0,
+        "ela": 0.09999999999999998,
+        "database": 0.1
+      },
+      "timestamp": "2026-03-25T22:07:41.873485",
+      "requires_manual_review": true,
+      "status_color": "#dc3545",
+      "status_icon": "❌"
+    },
+    "extracted_data": {
+      "Name": "Topic Aadhaaritis",
+      "ID Number": "4444 5555 6666"
+    },
+    "processing_time_ms": 41990.28253555298,
+    "log_type": "verification"
+  },
+  {
+    "timestamp": "2026-03-25T22:12:16.548844",
+    "session_id": "0adc4117",
+    "result": {
+      "status": "Inconclusive",
+      "confidence": 0.7000000000000001,
+      "risk_percentage": 29,
+      "explanations": [
+        "Adequate text extracted",
+        "Valid ID number format detected",
+        "Valid name format detected",
+        "High compression inconsistency detected (std: 27.6)",
+        "Extreme pixel differences suggest manipulation",
+        "ID and name match database records exactly",
+        "Database verified but image analysis shows inconsistencies"
+      ],
+      "module_scores": {
+        "ocr": 1.0,
+        "ela": 0.09999999999999998,
+        "database": 1.0
+      },
+      "timestamp": "2026-03-25T22:12:16.548666",
+      "requires_manual_review": true,
+      "status_color": "#6c757d",
+      "status_icon": "❓"
+    },
+    "extracted_data": {
+      "Name": "ANIL SHARMA",
+      "ID Number": "3871 8082 9388"
+    },
+    "processing_time_ms": 34441.74861907959,
+    "log_type": "verification"
+  },
+  {
+    "timestamp": "2026-03-25T22:16:11.177679",
+    "session_id": "0adc4117",
+    "result": {
+      "status": "Inconclusive",
+      "confidence": 0.2833333333333334,
+      "risk_percentage": 71,
+      "explanations": [
+        "Adequate text extracted",
+        "No ID number detected",
+        "No name detected",
+        "Moderate compression inconsistency detected (std: 24.0)",
+        "Extreme pixel differences suggest manipulation",
+        "ID not found in database",
+        "Incomplete extraction limits database verification",
+        "Overall confidence too low for definitive decision"
+      ],
+      "module_scores": {
+        "ocr": 0.4,
+        "ela": 0.39999999999999997,
+        "database": 0.05
+      },
+      "timestamp": "2026-03-25T22:16:11.177556",
+      "requires_manual_review": true,
+      "status_color": "#6c757d",
+      "status_icon": "❓"
+    },
+    "extracted_data": {
+      "Name": "Not found",
+      "ID Number": "Not found"
+    },
+    "processing_time_ms": 18289.08920288086,
+    "log_type": "verification"
+  }
+]
